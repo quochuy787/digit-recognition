@@ -1,0 +1,53 @@
+{
+  "data": {
+    "n_total": 1797,
+    "n_train": 1437,
+    "n_test": 360,
+    "pca_var_2d": 0.2850936482369929
+  },
+  "KNN": {
+    "test_accuracy": 0.9861111111111112,
+    "precision": 0.9865746865746866,
+    "recall": 0.9858730158730159,
+    "f1": 0.985890641187982,
+    "train_time_s": 1.093954500000109,
+    "predict_ms_per_img": 0.028572777793872066,
+    "params": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    },
+    "cv_accuracy": 0.9902463221060781,
+    "cv5_full_mean": 0.9883070256886413,
+    "cv5_full_std": 0.0064534841841823705
+  },
+  "SVM (RBF)": {
+    "test_accuracy": 0.9944444444444445,
+    "precision": 0.9945945945945945,
+    "recall": 0.9943650793650793,
+    "f1": 0.9944025479060585,
+    "train_time_s": 11.20322060000035,
+    "predict_ms_per_img": 0.03754138888325542,
+    "params": {
+      "C": 10,
+      "gamma": "scale"
+    },
+    "cv_accuracy": 0.9888646922183508,
+    "cv5_full_mean": 0.9910971835345095,
+    "cv5_full_std": 0.003245017234801964
+  },
+  "CNN (small)": {
+    "test_accuracy": 0.9944444444444445,
+    "precision": 0.9945945945945945,
+    "recall": 0.9942857142857143,
+    "f1": 0.9943190975020144,
+    "train_time_s": 2.4364857000036864,
+    "predict_ms_per_img": 0.014149722240593594,
+    "params": {
+      "filters": 12,
+      "hidden": 64,
+      "epochs": 40
+    },
+    "cv_accuracy": null
+  },
+  "best_model": "SVM (RBF)"
+}
